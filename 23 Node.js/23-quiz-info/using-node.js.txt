@@ -1,0 +1,16 @@
+
+Resources for each lesson are provided for downloading, often in a compressed zip format.
+You need to extract (unzip) the files after downloading them to use their contents.
+Setting Up Project Folder:
+
+Create a dedicated folder for all your web development projects, named "web development projects."
+Move the unzipped resources into this folder for easy access.
+Using VS Code:
+
+Open Visual Studio Code and create a new window to work in.
+Navigate to your "web development projects" folder to access your files.
+Accessing Resources:
+
+Follow instructions to download resources from the course section, 
+ensuring that you locate the right links for the zipped files.
+
